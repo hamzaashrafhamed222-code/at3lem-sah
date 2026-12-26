@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اتعلم صح - نظام البكالوريا</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#050505;color:#fff;font-family:'Tajawal',Arial;padding-bottom:10px}
+header{background:radial-gradient(circle at top,#1a1400,#000 75%);text-align:center;padding:38px 15px 28px;border-bottom:3px solid #FFD700}
+header h1{margin:0;font-family:'Amiri',serif;font-size:62px;color:#FFD700;line-height:1.1}
+header .sub{color:#FFE27A;font-size:19px;font-weight:700;margin-top:8px;line-height:1.7}
+header .sys{display:inline-block;background:#FFD700;color:#000;padding:8px 26px;border-radius:25px;font-weight:900;margin-top:14px}
+header .trust{color:#7CFFB2;font-size:13px;font-weight:700;margin-top:10px}
+.box{background:#0D0D0D;max-width:520px;margin:18px auto;padding:22px;border-radius:20px;border:1px solid #FFD70066}
+h2{color:#FFD700;margin:0 0 14px;font-size:23px;font-weight:900}
+h3{color:#FFE27A;font-size:18px;margin:20px 0 10px;border-right:4px solid #FFD700;padding-right:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{width:100%;border:1px solid #FFD70066;padding:16px;border-radius:14px;background:#141414;color:#fff;font-family:'Tajawal';font-weight:800;font-size:17px;cursor:pointer}
+button:active{transform:scale(.96);background:#FFD700;color:#000}
+button.main{background:linear-gradient(90deg,#C9A227,#FFD700);color:#000;font-weight:900;border:0;margin-top:14px}
+button.back{background:#222;color:#ccc;margin-top:12px}
+button.big{padding:22px;font-size:20px}
+input{width:100%;padding:14px;margin:7px 0 10px;border:1px solid #FFD70066;border-radius:12px;background:#000;color:#fff;font-size:16px}
+input.error{border-color:#ff5252}
+label{color:#FFE27A;font-weight:700;font-size:14px;display:block}
+.subject{width:100%;text-align:right;background:#161616;border:1px solid #333;padding:14px;border-radius:12px;margin:7px 0;color:#fff;font-weight:700}
+.subject:active{background:#FFD700;color:#000}
+.unit{display:block;background:#161616;border:1px solid #333;padding:13px;border-radius:12px;margin:8px 0;color:#FFE27A;text-decoration:none;font-weight:700}
+.unit:active{background:#FFD700;color:#000}
+.tag{background:#FFD700;color:#000;font-size:12px;padding:3px 9px;border-radius:20px}
+.tag2{background:#333;color:#FFE27A;font-size:12px;padding:3px 9px;border-radius:20px}
+.link{display:block;background:#161616;border:1px solid #333;padding:13px;border-radius:12px;margin:8px 0;color:#FFD700;text-decoration:none;font-weight:700}
+.footer{background:#0a0a0a;border-top:2px solid #FFD700;padding:18px 12px;text-align:center;margin-top:22px}
+.footer .dev{font-size:12px;color:#aaa}
+.footer .ar{font-family:'Amiri',serif;color:#FFD700;font-size:28px;line-height:1.2}
+.footer .en{color:#FFE27A;font-size:15px;font-weight:800;letter-spacing:2px}
+.footer .phone{display:inline-block;background:#FFD700;color:#000;padding:8px 22px;border-radius:25px;text-decoration:none;font-weight:900;margin-top:8px}
+.footer .foot{color:#888;font-size:12px;margin-top:10px;line-height:1.8}
+.note{color:#FFE27A;font-size:13px;font-weight:700}
+.page{display:none}
+#home{display:block}
+.err{color:#ff6b6b;font-size:14px;min-height:18px}
+.ok{color:#7CFFB2;font-size:14px}
+</style>
+</head>
+<body>
+<header><h1>اتعلم صح</h1><div class="sub">المنصة التعليمية الأولى في الثانوية العامة<br>نظام البكالوريا</div><div class="sys">🎓 أولى + تانية + تالتة ثانوي</div><div class="trust">🔒 منصة موثوقة ومؤمنة - موقع محمي</div></header>
+<div class="box page" id="home">
+<h2 style="text-align:center">اختار صفك 👇</h2>
+<button class="big" onclick="go('g1')">📘 أولى ثانوي<br><small>🎓 نظام البكالوريا</small></button><br><br>
+<button class="big" onclick="go('g2')">📗 تانية ثانوي<br><small>🎓 نظام البكالوريا</small></button><br><br>
+<button class="big" onclick="go('g3')">📕 تالتة ثانوي<br><small>🎓 نظام البكالوريا</small></button>
+</div>
+<div class="box page" id="g1">
+<h2>أولى ثانوي - نظام البكالوريا</h2>
+<h3>اختار الترم - ترم أول ولا ترم ثاني؟</h3>
+<div class="grid"><button onclick="go('g1t1')">📘 الترم الأول</button><button onclick="go('g1t2')">📗 الترم الثاني</button></div>
+<button class="back" onclick="go('home')">⬅ رجوع</button>
+</div>
+<div class="box page" id="g1t1">
+<h2>أولى ثانوي - الترم الأول</h2>
+<h3>📘 المواد الأساسية - 6 مواد</h3>
+<button class="subject" onclick="openSub('عربي','أولى ثانوي','الترم الأول')">1 - عربي <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('انجليزي','أولى ثانوي','الترم الأول')">2 - انجليزي <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('تاريخ','أولى ثانوي','الترم الأول')">3 - تاريخ <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('رياضيات','أولى ثانوي','الترم الأول')">4 - رياضيات <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('علوم متكاملة','أولى ثانوي','الترم الأول')">5 - علوم متكاملة <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('فلسفة','أولى ثانوي','الترم الأول')">6 - فلسفة <span class="tag">أساسي</span></button>
+<h3>📗 المواد غير الأساسية - 3 مواد</h3>
+<button class="subject" onclick="openSub('دين','أولى ثانوي','الترم الأول')">دين <span class="tag2">غير أساسي</span></button>
+<button class="subject" onclick="openSub('برمجة','أولى ثانوي','الترم الأول')">برمجة <span class="tag2">غير أساسي</span></button>
+<button class="subject" onclick="openSub('لغة تانية','أولى ثانوي','الترم الأول')">لغة تانية - ايطالي / فرنسي / ألماني <span class="tag2">غير أساسي</span></button>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+<div class="box page" id="g1t2">
+<h2>أولى ثانوي - الترم الثاني</h2>
+<h3>📘 المواد الأساسية - 6 مواد</h3>
+<button class="subject" onclick="openSub('عربي','أولى ثانوي','الترم الثاني')">1 - عربي <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('انجليزي','أولى ثانوي','الترم الثاني')">2 - انجليزي <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('تاريخ','أولى ثانوي','الترم الثاني')">3 - تاريخ <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('رياضيات','أولى ثانوي','الترم الثاني')">4 - رياضيات <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('علوم متكاملة','أولى ثانوي','الترم الثاني')">5 - علوم متكاملة <span class="tag">أساسي</span></button>
+<button class="subject" onclick="openSub('فلسفة','أولى ثانوي','الترم الثاني')">6 - فلسفة <span class="tag">أساسي</span></button>
+<h3>📗 المواد غير الأساسية - 3 مواد</h3>
+<button class="subject" onclick="openSub('دين','أولى ثانوي','الترم الثاني')">دين <span class="tag2">غير أساسي</span></button>
+<button class="subject" onclick="openSub('برمجة','أولى ثانوي','الترم الثاني')">برمجة <span class="tag2">غير أساسي</span></button>
+<button class="subject" onclick="openSub('لغة تانية','أولى ثانوي','الترم الثاني')">لغة تانية - ايطالي / فرنسي / ألماني <span class="tag2">غير أساسي</span></button>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div><div class="box page" id="g2">
+<h2>تانية ثانوي - نظام البكالوريا</h2>
+<h3>اختار الجزء - الجزء = الترم</h3>
+<div class="grid"><button onclick="go('g2p1')">📘 الجزء الأول</button><button onclick="go('g2p2')">📗 الجزء الثاني</button></div>
+<button class="back" onclick="go('home')">⬅ رجوع</button>
+</div>
+<div class="box page" id="g2p1"><h2>تانية ثانوي - الجزء الأول</h2><h3>اختار مسارك - 4 مسارات</h3><button class="subject" onclick="go('p-med2')">🩺 طب وعلوم الحياة</button><button class="subject" onclick="go('p-eng2')">⚙️ هندسة</button><button class="subject" onclick="go('p-art2')">🎨 آداب وفنون</button><button class="subject" onclick="go('p-acc2')">💰 محاسبة وإدارة أعمال</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="g2p2"><h2>تانية ثانوي - الجزء الثاني</h2><h3>اختار مسارك - 4 مسارات</h3><button class="subject" onclick="go('p-med2')">🩺 طب وعلوم الحياة</button><button class="subject" onclick="go('p-eng2')">⚙️ هندسة</button><button class="subject" onclick="go('p-art2')">🎨 آداب وفنون</button><button class="subject" onclick="go('p-acc2')">💰 محاسبة وإدارة أعمال</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="p-med2"><h2>طب وعلوم الحياة - تانية - بكالوريا</h2><p class="note">اختار مادة واحدة فقط - لازم تختار واحدة بس</p><button class="subject" onclick="openSub('فيزياء','تانية ثانوي','طب وعلوم الحياة - بكالوريا')">فيزياء - بكالوريا</button><button class="subject" onclick="openSub('رياضيات','تانية ثانوي','طب وعلوم الحياة - بكالوريا')">رياضيات - بكالوريا</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="p-eng2"><h2>هندسة - تانية - بكالوريا</h2><p class="note">اختار مادة واحدة فقط - لازم تختار واحدة بس</p><button class="subject" onclick="openSub('كيمياء','تانية ثانوي','هندسة - بكالوريا')">كيمياء - بكالوريا</button><button class="subject" onclick="openSub('برمجة','تانية ثانوي','هندسة - بكالوريا')">برمجة - بكالوريا</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="p-art2"><h2>آداب وفنون - تانية - بكالوريا</h2><p class="note">اختار مادة واحدة فقط - لازم تختار واحدة بس</p><button class="subject" onclick="openSub('علم نفس','تانية ثانوي','آداب وفنون - بكالوريا')">علم نفس - بكالوريا</button><button class="subject" onclick="openSub('لغة تانية','تانية ثانوي','آداب وفنون - بكالوريا')">لغة تانية - بكالوريا</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="p-acc2"><h2>محاسبة وإدارة أعمال - تانية - بكالوريا</h2><p class="note">اختار مادة واحدة فقط - لازم تختار واحدة بس</p><button class="subject" onclick="openSub('محاسبة','تانية ثانوي','محاسبة وإدارة أعمال - بكالوريا')">محاسبة - بكالوريا</button><button class="subject" onclick="openSub('إدارة أعمال','تانية ثانوي','محاسبة وإدارة أعمال - بكالوريا')">إدارة أعمال - بكالوريا</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="g3"><h2>تالتة ثانوي - نظام البكالوريا</h2><h3>اختار مسارك - 4 مسارات</h3><button class="subject" onclick="go('p-med3')">🩺 طب وعلوم الحياة</button><button class="subject" onclick="go('p-eng3')">⚙️ هندسة</button><button class="subject" onclick="go('p-art3')">🎨 آداب وفنون</button><button class="subject" onclick="go('p-acc3')">💰 محاسبة وإدارة أعمال</button><button class="back" onclick="go('home')">⬅ رجوع</button></div>
+<div class="box page" id="p-med3"><h2>طب وعلوم الحياة - تالتة - بكالوريا</h2><p class="note">مادتين - هتاخدهم الاتنين</p><button class="subject" onclick="openSub('كيمياء','تالتة ثانوي','طب وعلوم الحياة - بكالوريا')">كيمياء - بكالوريا</button><button class="subject" onclick="openSub('أحياء','تالتة ثانوي','طب وعلوم الحياة - بكالوريا')">أحياء - بكالوريا</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="p-eng3"><h2>هندسة - تالتة - بكالوريا</h2><p class="note">مادتين - هتاخدهم الاتنين</p><button class="subject" onclick="openSub('فيزياء','تالتة ثانوي','هندسة - بكالوريا')">فيزياء - بكالوريا</button><button class="subject" onclick="openSub('رياضيات','تالتة ثانوي','هندسة - بكالوريا')">رياضيات - بكالوريا</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="p-art3"><h2>آداب وفنون - تالتة - بكالوريا</h2><p class="note">مادتين - هتاخدهم الاتنين</p><button class="subject" onclick="openSub('جغرافيا','تالتة ثانوي','آداب وفنون - بكالوريا')">جغرافيا - بكالوريا</button><button class="subject" onclick="openSub('احصاء','تالتة ثانوي','آداب وفنون - بكالوريا')">احصاء - بكالوريا</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="p-acc3"><h2>محاسبة وإدارة أعمال - تالتة - بكالوريا</h2><p class="note">مادتين - هتاخدهم الاتنين</p><button class="subject" onclick="openSub('اقتصاد','تالتة ثانوي','محاسبة وإدارة أعمال - بكالوريا')">اقتصاد - بكالوريا</button><button class="subject" onclick="openSub('رياضيات','تالتة ثانوي','محاسبة وإدارة أعمال - بكالوريا')">رياضيات - بكالوريا</button><button class="back" onclick="back()">⬅ رجوع</button></div>
+<div class="box page" id="subpage">
+<h2 id="subTitle">🎉 أهلاً بيك</h2>
+<p id="subInfo"></p>
+<h3>اختار الوحدة اللي انت عايزها - حسب كتاب الوزارة - بكالوريا</h3>
+<div id="units"></div>
+<h3>مواقع موثوقة + مراجعة - بكالوريا</h3>
+<div id="links"></div>
+<button class="main" onclick="go('register')">إكمال التسجيل ✅</button>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+<div class="box page" id="unitpage">
+<h2 id="unitTitle"></h2>
+<p id="unitInfo"></p>
+<a class="link" id="ytLink" href="#" target="_blank">▶️ شرح الوحدة على يوتيوب - موقع موثوق - بكالوريا</a>
+<a class="link" id="ggLink" href="#" target="_blank">📄 ملخص + مراجعة الوحدة على جوجل - موقع موثوق - بكالوريا</a>
+<a class="link" id="revLink" href="#" target="_blank">📝 مراجعة نهائية + أسئلة على الوحدة - بكالوريا</a>
+<button class="main" onclick="go('register')">إكمال التسجيل ✅</button>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+<div class="box page" id="register">
+<h2>تسجيل الدخول</h2>
+<p class="note">املا الخانات بالترتيب - البيانات لازم تكون صالحة للمصداقية</p>
+<label>1 - الاسم رباعي</label><input id="name" placeholder="اكتب اسمك رباعي - 4 كلمات"><p id="errName" class="err"></p>
+<label>2 - رقم الهاتف - مش أقل من 11 رقم</label><input id="phone" placeholder="01xxxxxxxxx - لازم يبدأ بـ 01" type="tel" maxlength="11"><p id="errPhone" class="err"></p>
+<label>3 - رقم ولي الأمر - مش أقل من 11 رقم</label><input id="parent" placeholder="01xxxxxxxxx - لازم يبدأ بـ 01" type="tel" maxlength="11"><p id="errParent" class="err"></p>
+<label>4 - الرقم القومي - لازم يكون صالح 14 رقم</label><input id="national" placeholder="14 رقم - يبدأ بـ 2 أو 3" type="tel" maxlength="14"><p id="errNat" class="err"></p>
+<p id="okMsg" class="ok"></p>
+<button class="main" onclick="finish()">✅ تأكيد البيانات و إكمال التسجيل</button>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+<div class="box page" id="done">
+<h2 style="text-align:center">تم التسجيل بنجاح 🎉</h2>
+<p style="text-align:center">تم إرسال رسالة إن في حد اشترك في الموقع ✅</p>
+<p id="summary" style="line-height:1.9"></p>
+<a id="waLink" href="https://wa.me/201208721230" target="_blank" style="display:block;text-align:center;background:#25D366;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold">ابعت تأكيد الاشتراك على واتساب 📱 - هيجيلي رسالة إن حد سجل</a>
+<button class="back" onclick="go('home')">رجوع للرئيسية</button>
+</div><div class="footer">
+<div class="dev">✦ تصميم وتطوير - المطور ✦</div>
+<div class="ar">꧁ حمـزة أشـرف ꧂</div>
+<div class="en">✦ H A M Z A &nbsp; A S H R A F ✦</div>
+<a class="phone" href="https://wa.me/201208721230">📱 01208721230</a>
+<div class="foot">© <span id="year">2026</span> اتعلم صح - جميع الحقوق محفوظة<br>🔒 منصة موثوقة ومؤمنة - موقع محمي - نظام البكالوريا</div>
+</div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+var hist=['home'];
+var curSub='',curGrade='',curTerm='';
+function show(id){var ps=document.querySelectorAll('.page');for(var i=0;i<ps.length;i++)ps[i].style.display='none';document.getElementById(id).style.display='block';window.scrollTo(0,0)}
+function go(id){hist.push(id);if(id=='home')show('home');else show(id)}
+function back(){if(hist.length>1){hist.pop();var p=hist[hist.length-1];if(p=='home')show('home');else show(p)}}
+var UNITS={
+'أولى ثانوي-عربي':['الوحدة الأولى: القراءة - قيم إنسانية - بكالوريا','الوحدة الثانية: النصوص - الشعر الجاهلي - بكالوريا','الوحدة الثالثة: النحو - بكالوريا','الوحدة الرابعة: البلاغة والأدب - بكالوريا'],
+'أولى ثانوي-انجليزي':['Unit 1: Family & Friends - بكالوريا','Unit 2: School Life - بكالوريا','Unit 3: Health & Sports - بكالوريا','Unit 4: Technology - بكالوريا'],
+'أولى ثانوي-تاريخ':['الوحدة الأولى: الحضارة المصرية القديمة - بكالوريا','الوحدة الثانية: اليونانية والرومانية - بكالوريا','الوحدة الثالثة: العصور الوسطى والإسلامية - بكالوريا'],
+'أولى ثانوي-رياضيات':['الوحدة الأولى: الجبر - الدوال - بكالوريا','الوحدة الثانية: الهندسة - التشابه والدائرة - بكالوريا','الوحدة الثالثة: حساب المثلثات - بكالوريا'],
+'أولى ثانوي-علوم متكاملة':['الوحدة الأولى: الكيمياء - المادة - بكالوريا','الوحدة الثانية: الفيزياء - الحركة والطاقة - بكالوريا','الوحدة الثالثة: الأحياء - الخلية والأرض - بكالوريا'],
+'أولى ثانوي-فلسفة':['الوحدة الأولى: التفكير الفلسفي - بكالوريا','الوحدة الثانية: المنطق - بكالوريا','الوحدة الثالثة: الأخلاق وفلسفة العلم - بكالوريا'],
+'أولى ثانوي-دين':['الوحدة الأولى: القرآن الكريم - بكالوريا','الوحدة الثانية: الحديث الشريف - بكالوريا','الوحدة الثالثة: العقيدة والعبادات - بكالوريا'],
+'أولى ثانوي-برمجة':['الوحدة الأولى: أساسيات البرمجة - بكالوريا','الوحدة الثانية: الخوارزميات - بكالوريا','الوحدة الثالثة: بايثون - بكالوريا'],
+'أولى ثانوي-لغة تانية':['الوحدة الأولى: التحيات والتعارف - بكالوريا','الوحدة الثانية: الأسرة والمدرسة - بكالوريا','الوحدة الثالثة: القواعد الأساسية - بكالوريا'],
+'تانية ثانوي-فيزياء':['الوحدة الأولى: الحركة في بعد واحد - بكالوريا','الوحدة الثانية: القوى والحركة - بكالوريا','الوحدة الثالثة: الشغل والطاقة والقدرة - بكالوريا','الوحدة الرابعة: مراجعة بكالوريا'],
+'تانية ثانوي-رياضيات':['الوحدة الأولى: الدوال الحقيقية - بكالوريا','الوحدة الثانية: النهايات والاتصال - بكالوريا','الوحدة الثالثة: التفاضل - بكالوريا','الوحدة الرابعة: تطبيقات التفاضل - بكالوريا'],
+'تانية ثانوي-كيمياء':['الوحدة الأولى: بنية الذرة - بكالوريا','الوحدة الثانية: الجدول الدوري - بكالوريا','الوحدة الثالثة: الروابط الكيميائية - بكالوريا','الوحدة الرابعة: التفاعلات - بكالوريا'],
+'تانية ثانوي-برمجة':['الوحدة الأولى: قواعد البيانات - بكالوريا','الوحدة الثانية: HTML - بكالوريا','الوحدة الثالثة: CSS و JavaScript - بكالوريا'],
+'تانية ثانوي-علم نفس':['الوحدة الأولى: مدخل علم النفس - بكالوريا','الوحدة الثانية: النمو النفسي - بكالوريا','الوحدة الثالثة: الدوافع والانفعالات - بكالوريا'],
+'تانية ثانوي-لغة تانية':['الوحدة الأولى: القواعد المتقدمة - بكالوريا','الوحدة الثانية: القراءة والفهم - بكالوريا','الوحدة الثالثة: التعبير الكتابي - بكالوريا'],
+'تانية ثانوي-محاسبة':['الوحدة الأولى: الدورة المحاسبية - بكالوريا','الوحدة الثانية: دفتر اليومية والأستاذ - بكالوريا','الوحدة الثالثة: القوائم المالية - بكالوريا'],
+'تانية ثانوي-إدارة أعمال':['الوحدة الأولى: وظائف الإدارة - بكالوريا','الوحدة الثانية: التخطيط والتنظيم - بكالوريا','الوحدة الثالثة: التسويق وريادة الأعمال - بكالوريا'],
+'تالتة ثانوي-كيمياء':['الوحدة الأولى: العناصر الانتقالية - بكالوريا','الوحدة الثانية: التحليل الكيميائي - بكالوريا','الوحدة الثالثة: الاتزان الكيميائي - بكالوريا','الوحدة الرابعة: الكيمياء العضوية - بكالوريا','الوحدة الخامسة: مراجعة نهائية بكالوريا'],
+'تالتة ثانوي-أحياء':['الوحدة الأولى: الدعامة والحركة - بكالوريا','الوحدة الثانية: التنسيق الهرموني - بكالوريا','الوحدة الثالثة: التكاثر - بكالوريا','الوحدة الرابعة: المناعة - بكالوريا','الوحدة الخامسة: الوراثة وال DNA - بكالوريا'],
+'تالتة ثانوي-فيزياء':['الوحدة الأولى: التيار الكهربي - بكالوريا','الوحدة الثانية: المغناطيسية - بكالوريا','الوحدة الثالثة: الفيزياء الحديثة - بكالوريا','الوحدة الرابعة: مراجعة نهائية بكالوريا'],
+'تالتة ثانوي-رياضيات':['الوحدة الأولى: الجبر والهندسة الفراغية - بكالوريا','الوحدة الثانية: التفاضل والتكامل - بكالوريا','الوحدة الثالثة: الاستاتيكا - بكالوريا','الوحدة الرابعة: الديناميكا - بكالوريا'],
+'تالتة ثانوي-جغرافيا':['الوحدة الأولى: الجغرافيا السياسية - بكالوريا','الوحدة الثانية: التكتلات الاقتصادية - بكالوريا','الوحدة الثالثة: الأحلاف العسكرية - بكالوريا'],
+'تالتة ثانوي-احصاء':['الوحدة الأولى: الارتباط - بكالوريا','الوحدة الثانية: الانحدار - بكالوريا','الوحدة الثالثة: المتغيرات العشوائية - بكالوريا','الوحدة الرابعة: التوزيعات - بكالوريا'],
+'تالتة ثانوي-اقتصاد':['الوحدة الأولى: المشكلة الاقتصادية - بكالوريا','الوحدة الثانية: الدخل القومي - بكالوريا','الوحدة الثالثة: النقود والبنوك - بكالوريا','الوحدة الرابعة: التجارة الدولية - بكالوريا']
+};
+function openSub(sub,grade,term){
+curSub=sub;curGrade=grade;curTerm=term;hist.push('subpage');
+document.getElementById('subTitle').textContent='🎉 أهلاً بيك في مادة '+sub;
+document.getElementById('subInfo').textContent=grade+' - نظام البكالوريا - '+term+' - اختار الوحدة اللي انت عايزها';
+var key=grade+'-'+sub;
+var list=UNITS[key]||['الوحدة الأولى: شرح كامل - بكالوريا - '+sub,'الوحدة الثانية: شرح كامل - بكالوريا - '+sub,'الوحدة الثالثة: مراجعة بكالوريا - '+sub];
+var h='';for(var i=0;i<list.length;i++){h+='<a class="unit" href="javascript:void(0)" onclick="openUnit(\''+list[i].replace(/'/g,'')+'\')">📚 '+list[i]+' ▶️</a>'}
+document.getElementById('units').innerHTML=h;
+var q=encodeURIComponent(sub+' '+grade+' بكالوريا شرح');
+document.getElementById('links').innerHTML='<a class="link" href="https://www.youtube.com/results?search_query='+q+'" target="_blank">▶️ كل شروحات '+sub+' على يوتيوب - مواقع موثوقة - بكالوريا</a><a class="link" href="https://www.google.com/search?q='+q+'+ملخص" target="_blank">📄 كل ملخصات '+sub+' على جوجل - مواقع موثوقة - بكالوريا</a>';
+show('subpage');
+}
+function openUnit(unit){
+hist.push('unitpage');
+document.getElementById('unitTitle').textContent='📚 '+unit;
+document.getElementById('unitInfo').textContent=curSub+' - '+curGrade+' - '+curTerm+' - نظام البكالوريا';
+var q=encodeURIComponent(curSub+' '+unit+' '+curGrade+' بكالوريا شرح');
+document.getElementById('ytLink').href='https://www.youtube.com/results?search_query='+q;
+document.getElementById('ggLink').href='https://www.google.com/search?q='+q+'+ملخص';
+document.getElementById('revLink').href='https://www.google.com/search?q='+q+'+مراجعة+نهائية+أسئلة';
+show('unitpage');
+}
+function isPhone(v){return /^01[0-9]{9}$/.test(v)}
+function isNat(v){if(!/^[0-9]{14}$/.test(v))return false;if(!(v[0]=='2'||v[0]=='3'))return false;var m=parseInt(v.substring(3,5),10);if(m<1||m>12)return false;var d=parseInt(v.substring(5,7),10);if(d<1||d>31)return false;return true}
+function finish(){
+var n=document.getElementById('name'),ph=document.getElementById('phone'),pa=document.getElementById('parent'),nat=document.getElementById('national');
+var ok=true;
+document.getElementById('errName').textContent='';document.getElementById('errPhone').textContent='';document.getElementById('errParent').textContent='';document.getElementById('errNat').textContent='';
+if(!n.value||n.value.trim().split(/\s+/).length<4){document.getElementById('errName').textContent='❌ الاسم لازم يكون رباعي';ok=false}
+if(!isPhone(ph.value)||ph.value.length<11){document.getElementById('errPhone').textContent='❌ رقم الهاتف مش صالح - لازم مش أقل من 11 رقم ويبدأ بـ 01';ok=false}
+if(!isPhone(pa.value)||pa.value.length<11){document.getElementById('errParent').textContent='❌ رقم ولي الأمر مش صالح - لازم مش أقل من 11 رقم ويبدأ بـ 01';ok=false}
+if(ph.value&&pa.value&&ph.value==pa.value){document.getElementById('errParent').textContent='❌ رقم ولي الأمر لازم يكون مختلف';ok=false}
+if(!isNat(nat.value)){document.getElementById('errNat').textContent='❌ الرقم القومي مش صالح - لازم 14 رقم ويبدأ بـ 2 أو 3 وتاريخ ميلاد صحيح - للمصداقية';ok=false}
+if(!ok)return;
+document.getElementById('okMsg').textContent='✅ كل البيانات صالحة';
+document.getElementById('summary').innerHTML='الاسم: '+n.value+'<br>رقم الطالب: '+ph.value+'<br>رقم ولي الأمر: '+pa.value+'<br>الرقم القومي: '+nat.value;
+document.getElementById('waLink').href='https://wa.me/201208721230?text='+encodeURIComponent('🔔 حد جديد اشترك في اتعلم صح\nالاسم: '+n.value+'\nرقم الطالب: '+ph.value+'\nرقم ولي الامر: '+pa.value+'\nالرقم القومي: '+nat.value);
+hist.push('done');show('done');
+}
+</script>
+</body>
+</html>
